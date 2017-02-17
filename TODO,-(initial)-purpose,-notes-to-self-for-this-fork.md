@@ -3,8 +3,8 @@
 initial todo list (notes to self)
 
 * [x] clone from orig
-* clone locally, compile ok
-* run tests
-* init ci
-* gather squaring info, link(s)
+* [ ] clone locally, compile ok
+* [ ] run tests
+* [ ] init ci
+* [ ] gather squaring info, link(s)
 * 
