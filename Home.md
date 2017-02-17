@@ -6,6 +6,6 @@ initial todo list (notes to self)
 * [x] clone from orig
 * [ ] clone locally, compile ok
 * [ ] run tests (are there any?)
-* [ ] init ci
+* [ ] init ci (at least/ initially re-use travis config, new/our project?)
 * [x] gather squaring info, link(s) -> http://theinstructionlimit.com/squaring-the-thumbsticks
 
