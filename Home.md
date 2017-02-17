@@ -7,5 +7,5 @@ initial todo list (notes to self)
 * [ ] clone locally, compile ok
 * [ ] run tests
 * [ ] init ci
-* [ ] gather squaring info, link(s) -> @ingvaldsson
+* [ ] gather squaring info, link(s)
 * 
