@@ -1,3 +1,4 @@
+## TODO, (initial) purpose, notes to self for this fork
 # squaring
 
 initial todo list (notes to self)
@@ -6,5 +7,5 @@ initial todo list (notes to self)
 * [ ] clone locally, compile ok
 * [ ] run tests
 * [ ] init ci
-* [ ] gather squaring info, link(s)
+* [ ] gather squaring info, link(s) -> @ingvaldsson
 * 
