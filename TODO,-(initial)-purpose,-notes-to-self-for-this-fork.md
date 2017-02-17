@@ -2,7 +2,7 @@
 
 initial todo list (notes to self)
 
-* [ ] clone from orig
+* [x] clone from orig
 * clone locally, compile ok
 * run tests
 * init ci
