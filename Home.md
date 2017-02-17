@@ -7,5 +7,5 @@ initial todo list (notes to self)
 * [ ] clone locally, compile ok
 * [ ] run tests
 * [ ] init ci
-* [ ] gather squaring info, link(s)
+* [x] gather squaring info, link(s) -> http://theinstructionlimit.com/squaring-the-thumbsticks
 * 
