@@ -13,4 +13,7 @@ initial todo list (notes to self)
  * [ ] test with controller - modify something, test in some program/ game with jstest open, repeat with jstest closed after mod
  * [ ] identify place in code for saving changes...
 * [ ] understand math/algorithms behind squaring
-* [ ] create a new squaring widget for xbox controller GUI in the gtk based jstest
+* [ ] add squaring button/ field - be able to turn on/off, specify inner roundness
+ * [ ] identify place in code for putting gui elements, add f.ex placeholder text ("SQUARING HERE...")
+ * [ ] create a new squaring widget for xbox controller GUI in the gtk based jstest - copy/ paste, probl, from other widgets - also take a look at GTK+ docs
+
