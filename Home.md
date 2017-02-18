@@ -11,7 +11,7 @@ initial todo list (notes to self)
 * [x] gather squaring info, link(s) -> http://theinstructionlimit.com/squaring-the-thumbsticks
 * [ ] find how jstest saves configurations
  * [x] test with controller - modify something, test in some program/ game with jstest open, repeat with jstest closed after mod
-  * results were negative, config didnt even work in RL when jstest was open 
+   * results were negative, config didnt even work in RL when jstest was open 
  * [ ] identify place in code for saving changes...
 * [ ] understand math/algorithms behind squaring
 * [ ] add squaring button/ field - be able to turn on/off, specify inner roundness
